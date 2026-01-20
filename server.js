@@ -11,12 +11,7 @@ app.get('/', (req,res) => {
 
 // เพิ่ม POST /login
 app.post('/login', (req, res) => {
-    const { username, password } = req.body;
-    // ตัวอย่างการเช็คข้อมูลเบื้องต้น
-    if (username === 'admin' && password === '1234') {
-        res.status(200).send({ message: 'Login Successful!' });
-    } else {
-        res.status(401).send({ message: 'Login Failed!' });
-    }
+    res.send('Login Success');
 });
+
 app.listen(3000, () => console.log('Run!'));
