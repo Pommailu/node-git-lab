@@ -7,3 +7,6 @@ app.get('/', (req, res) => {
 });
 
 app.listen(3000, () => console.log('Run!'));
+app.post('/login', (req, res) => {
+    res.send('Login Success');
+});
